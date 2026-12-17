@@ -1,0 +1,123 @@
+:root {
+  --bg: #ffffff;
+  --bg-elevated: #ffffff;
+  --ink: #111111;
+  --ink-muted: #5a5a55;
+  --ink-soft: #8a8a84;
+  --border: #111111;
+  --grid-dot: rgba(17, 17, 17, 0.08);
+
+  --about: #3B82F6;
+  --about-soft: #DBEAFE;
+  --work: #EF4444;
+  --work-soft: #FEE2E2;
+  --contact: #F59E0B;
+  --contact-soft: #FEF3C7;
+
+  --accent-red: #c45c5c;
+  --shadow: rgba(17, 17, 17, 0.08);
+
+  --font-ui: 'IBM Plex Sans', 'Segoe UI', sans-serif;
+  --font-pixel: 'Press Start 2P', ui-monospace, monospace;
+  --font-display: 'Space Grotesk', 'IBM Plex Sans', sans-serif;
+
+  --world-pad: clamp(1rem, 3vw, 2.5rem);
+  --header-h: 3.25rem;
+  --player-size: 48px;
+  --folder-size: 72px;
+  --interact-radius: 78px;
+  --move-speed: 160;
+  --z-cursor: 9999;
+  --z-ui: 100;
+  --z-section: 200;
+  --z-loading: 300;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+  height: 100%;
+}
+
+html {
+  background: var(--bg);
+}
+
+body {
+  font-family: var(--font-ui);
+  color: var(--ink);
+  background: var(--bg);
+  overflow: hidden;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body.has-custom-cursor,
+body.has-custom-cursor * {
+  cursor: none !important;
+}
+
+button,
+a,
+input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #111;
+  color: #fff;
+}
+
+.pixel-border {
+  border: 2px solid var(--ink);
+  box-shadow: 2px 2px 0 var(--shadow);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

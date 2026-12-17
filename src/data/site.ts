@@ -9,7 +9,7 @@ export const site = {
   email: 'iqbalvazahayil2468@gmail.com',
   github: 'https://github.com/mohammediqbalv',
   linkedin: 'https://www.linkedin.com/in/mohammed-iqbal-v/',
-  instagram: 'https://www.instagram.com/iqbal_v',
+  instagram: 'https://www.instagram.com/iqbal_v___',
   bio: "I am an MCA graduate with a technical background in Full Stack Web Development, Python Development, DevOps Engineering, and IT Technical Support.\n\nI have knowledge of developing responsive web applications, building backend systems, working with databases, troubleshooting technical issues, and using modern software development and deployment tools.\n\nMy technical knowledge includes React.js, Node.js, Python, Django, Flask, SQL, MongoDB, Linux, Git, Docker, Jenkins, and AWS.\n\nI am also familiar with CI/CD pipelines, containerization, application deployment, cloud infrastructure fundamentals, system administration, and technical troubleshooting.\n\nI enjoy learning new technologies, developing practical software solutions, automating workflows, and solving real-world technical problems.",
   skills: [
     'HTML5', 'CSS3', 'JavaScript ES6+', 'React.js', 'Node.js', 'Express.js',

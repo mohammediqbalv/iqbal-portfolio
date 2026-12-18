@@ -2,16 +2,20 @@
 pipeline {
     agent any
 
+    environment {
+        PATH = "/usr/local/bin:/opt/homebrew/bin:${env.PATH}"
+    }
+
     stages {
         stage('Checkout') {
             steps {
-                checkout scm
-                echo 'GitHub repository checked out successfully!'
+                echo 'Repository checked out successfully!'
             }
         }
 
         stage('Check Node.js') {
             steps {
+                sh 'which node'
                 sh 'node --version'
                 sh 'npm --version'
             }
@@ -35,7 +39,7 @@ pipeline {
             echo 'Portfolio build completed successfully!'
         }
         failure {
-            echo 'Portfolio pipeline failed. Check the console output.'
+            echo 'Portfolio pipeline failed!'
         }
     }
 }

@@ -36,7 +36,7 @@ export function PortfolioSection({
     >
       <div className="section-content-wrapper">
         <button type="button" className="navigate-btn" onClick={onBack}>
-          navigate
+          navigate aakkuuu1
         </button>
         {children}
       </div>
